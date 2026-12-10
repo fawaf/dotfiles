@@ -18,7 +18,7 @@ easily with the official sdk in the future if one were to exist.
 
 ## settings
 
-do not ever edit the local settings files, only edit the global user settings files
+NEVER edit the local settings files, ONLY edit the global user settings files
 and tell me what changes you are making to it.
 
 ## communication
@@ -46,3 +46,6 @@ asking again.
 any write that is NOT in the repo/dir must always ask for permission each and every time.
 
 any action that does not happen inside the repo/dir MUST always ask me for permission.
+
+## file names
+always use the `.yaml` extension for yaml files
