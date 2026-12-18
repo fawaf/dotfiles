@@ -2,6 +2,12 @@
   "segments": {
     "right": [
       {
+        "function": "powerline.segments.common.net.external_ip",
+        "args": {
+          "interval": 1000
+        }
+      },
+      {
         "function": "powerline.segments.common.time.date",
         "name": "time",
         "args": {
