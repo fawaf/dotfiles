@@ -54,7 +54,7 @@
       "mcp__claude_ai_Google_Drive__download_file_content"
     ]
   },
-  "model": "sonnet",
+  "model": "opus",
   "spinnerVerbs": {
     "mode": "append",
     "verbs": [
