@@ -1,4 +1,7 @@
 {
+  "common": {
+    "paths": ["~/.config/powerline/segments"]
+  },
   "ext": {
     "tmux": {
       "theme": "waf"

@@ -14,6 +14,15 @@
           "format": "Week %V / %A %Y-%m-%d / %H:%M:%S",
           "istime": true
         }
+      },
+      {
+        "function": "waf_time.utc_date",
+        "name": "utc_time",
+        "priority": 50,
+        "args": {
+          "format": "%A %Y-%m-%d / %H:%M:%S UTC",
+          "istime": true
+        }
       }
     ]
   }
